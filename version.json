@@ -1,7 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8.10",
-  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.8.10/VideoKey-v2.8.10.apk",
-  "forceUpdate": true,
-  "releaseNotes": "• Emergency Hotfix: Inayos ang force close sa app launch / startup sa mga phones & tablets\n• Ibinalik ang default portrait mode para sa regular na mga device\n• Pinatibay ang audio at window engine para sa lahat ng Android version"
+  "versionCode": 20,
+  "versionName": "2.9.0",
+  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.0/VideoKey-v2.9.0.apk",
+  "releaseNotes": "VideoKey v2.9.0: Cinema Auto-Hide Landscape UI, Full Android TV D-Pad Support, 5 Full-Band Karaoke Fanfare Tiers, 6 New Countdown Designs, Active Lyric Zoom Toggle, Hold-and-Drag Queue Reorder, Phone Remote Upgrades & GCash VIP."
 }
