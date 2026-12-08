@@ -1,6 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "2.9.2",
-  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.2/VideoKey-v2.9.2.apk",
-  "releaseNotes": "VideoKey v2.9.2 (Hotfix): Zero-Regex search crash & lag fix (U_MEMORY_ALLOCATION_ERROR) + faster startup and lower RAM on older phones."
+  "versionCode": 23,
+  "versionName": "2.9.3",
+  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.3/VideoKey-v2.9.3.apk",
+  "forceUpdate": false,
+  "releaseNotes": "• Live Party Reactions (👏 🔥 ❤️ 😂 🎤) & Running Party Greetings Banner mula sa Phone Remote (hindi nakakaharang sa lyrics)\n• Session Leaderboard (🏆 LEADERBOARD) & Recently Sung (🕒 RECENT) sa Home screen + Quick RES (Reserve) button\n• Scoreboard ON/OFF toggle (default OFF) + Smart Auto-Key & Tempo Memory (VIP Only)\n• Mas malinis na Phone Remote bottom bar at mas manipis na Home spacing\n• Pinatibay na App Security (R8 Obfuscation, allowBackup=false, Permanent Signing Key)"
 }
