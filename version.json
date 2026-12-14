@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "2.9.3",
-  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.3/VideoKey-v2.9.3.apk",
+  "versionCode": 24,
+  "versionName": "2.9.4",
+  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.4/VideoKey-v2.9.4.apk",
   "forceUpdate": false,
-  "releaseNotes": "• Live Party Reactions (👏 🔥 ❤️ 😂 🎤) & Running Party Greetings Banner mula sa Phone Remote (hindi nakakaharang sa lyrics)\n• Session Leaderboard (🏆 LEADERBOARD) & Recently Sung (🕒 RECENT) sa Home screen + Quick RES (Reserve) button\n• Scoreboard ON/OFF toggle (default OFF) + Smart Auto-Key & Tempo Memory (VIP Only)\n• Mas malinis na Phone Remote bottom bar at mas manipis na Home spacing\n• Pinatibay na App Security (R8 Obfuscation, allowBackup=false, Permanent Signing Key)"
+  "releaseNotes": "• Live Mic Echo Suite: Real-time karaoke echo, Mic/Output Selector (Phone/BT/AUX), Noise Reduction (Off/Low/High), at hiwalay na Mic Volume\n• Studio-Grade Bass Boost (DEEP/PUNCHY) & Treble EQ + MP4/MP3 treble fix\n• Dynamic Score Drop sa MEDIUM & HARD kapag laging miss + Select a Song Font Size Slider (TV D-Pad supported)\n• Fixes: VIP Instrumental Display unlock, Phone Remote Wi-Fi/Hotspot, Android 11-17 YouTube Downloader crash fix, at Landscape UI Mode lock"
 }
