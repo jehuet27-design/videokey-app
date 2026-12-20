@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "2.9.4",
-  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.4/VideoKey-v2.9.4.apk",
+  "versionCode": 25,
+  "versionName": "2.9.5",
+  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.5/VideoKey-v2.9.5.apk",
   "forceUpdate": false,
-  "releaseNotes": "• Live Mic Echo Suite: Real-time karaoke echo, Mic/Output Selector (Phone/BT/AUX), Noise Reduction (Off/Low/High), at hiwalay na Mic Volume\n• Studio-Grade Bass Boost (DEEP/PUNCHY) & Treble EQ + MP4/MP3 treble fix\n• Dynamic Score Drop sa MEDIUM & HARD kapag laging miss + Select a Song Font Size Slider (TV D-Pad supported)\n• Fixes: VIP Instrumental Display unlock, Phone Remote Wi-Fi/Hotspot, Android 11-17 YouTube Downloader crash fix, at Landscape UI Mode lock"
+  "releaseNotes": "• MP3/WAV + LRC & Encrypted .VKKAR Karaoke Player (VIP): Look-Ahead Row Flip, Font-Size Auto-Wrap, 5-Band EQ Presets, at Auto-Save Per-Song SYNC\n• Built-in Lyric Sync & Pack to VKKAR (VIP): I-sync nang manual ang sariling MP3/WAV + lyrics (may Vocal Guide at Auto-Scroll) at i-pack sa .VKKAR sa Profile\n• TV Mode Upgrade: Single-press D-Pad buttons at Theme-Matched High-Visibility Focus Selector (Cloud, Settings, Profile, Tools)\n• Fixes: Cinema Mode MP3 Side Drawer, MP3+LRC hardware volume fix, Search Bar backspace fix, Auto-Hide Live Preview, at Cloudflare CDN catalog sync"
 }
