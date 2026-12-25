@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "2.9.5",
-  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.5/VideoKey-v2.9.5.apk",
+  "versionCode": 26,
+  "versionName": "2.9.6",
+  "apkUrl": "https://github.com/jehuet27-design/videokey-app/releases/download/v2.9.6/VideoKey-v2.9.6.apk",
   "forceUpdate": false,
-  "releaseNotes": "• MP3/WAV + LRC & Encrypted .VKKAR Karaoke Player (VIP): Look-Ahead Row Flip, Font-Size Auto-Wrap, 5-Band EQ Presets, at Auto-Save Per-Song SYNC\n• Built-in Lyric Sync & Pack to VKKAR (VIP): I-sync nang manual ang sariling MP3/WAV + lyrics (may Vocal Guide at Auto-Scroll) at i-pack sa .VKKAR sa Profile\n• TV Mode Upgrade: Single-press D-Pad buttons at Theme-Matched High-Visibility Focus Selector (Cloud, Settings, Profile, Tools)\n• Fixes: Cinema Mode MP3 Side Drawer, MP3+LRC hardware volume fix, Search Bar backspace fix, Auto-Hide Live Preview, at Cloudflare CDN catalog sync"
+  "releaseNotes": "• External Storage Support (USB / SD Card): Mag-save at mag-play ng kanta direkta mula sa USB Flash Drive o SD Card (Profile > Storage Location)\n• Upload TV Background via Mobile Remote: Mag-upload ng sariling Photo o MP4 video bilang TV background mula sa phone\n• Favorite ❤️ Button sa Mobile Remote: Naka-sync nang real-time sa TV Songbook\n• Pantig-by-Pantig Lyric Sync (MP3+LRC): Slide-to-Highlight, trailing <end> tag, at Save button sa Edit Lyrics\n• TV Mode UI Polish: Mas malinaw na Cloud Song focus, full-view QR Code sa TV Keypad, at pantay-pantay na Playback Controls"
 }
